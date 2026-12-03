@@ -20,6 +20,8 @@ TEMPLATE_DEBUG = False
 
 # Allowed hosts - ensure Render domain is included
 ALLOWED_HOSTS = [
+    'portfolio-533943111495.asia-south1.run.app',
+    'pawan980.cloud.run',
     'portfolio-xj33.onrender.com',  # Old Render URL
     'pawan980.onrender.com',
     'pawan980.live',
