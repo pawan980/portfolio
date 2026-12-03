@@ -4,7 +4,6 @@ Analytics models for tracking user interactions.
 from django.db import models
 from apps.core.models import TimeStampedModel
 
-
 class ResumeDownload(TimeStampedModel):
     """Track resume downloads for analytics."""
     
