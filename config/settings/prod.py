@@ -21,6 +21,7 @@ TEMPLATE_DEBUG = False
 # Allowed hosts - ensure Render domain is included
 ALLOWED_HOSTS = [
     'portfolio-533943111495.asia-south1.run.app',
+    '.run.app',
     'pawan980.cloud.run',
     'portfolio-xj33.onrender.com',  # Old Render URL
     'pawan980.onrender.com',
@@ -38,6 +39,7 @@ CSRF_TRUSTED_ORIGINS = [
 ]
 
 # Security middleware settings
+USE_X_FORWARDED_HOST = True
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 SECURE_SSL_REDIRECT = env.bool('SECURE_SSL_REDIRECT', default=True)
 SESSION_COOKIE_SECURE = True
